@@ -1,0 +1,41 @@
+rep_id,region,tenure_band
+1,East,Under 1 year
+2,East,Under 1 year
+3,East,1-3 years
+4,East,1-3 years
+5,East,1-3 years
+6,East,1-3 years
+7,East,4+ years
+8,East,4+ years
+9,East,4+ years
+10,East,4+ years
+11,West,Under 1 year
+12,West,Under 1 year
+13,West,1-3 years
+14,West,1-3 years
+15,West,1-3 years
+16,West,1-3 years
+17,West,4+ years
+18,West,4+ years
+19,West,4+ years
+20,West,4+ years
+21,North,Under 1 year
+22,North,Under 1 year
+23,North,1-3 years
+24,North,1-3 years
+25,North,1-3 years
+26,North,1-3 years
+27,North,4+ years
+28,North,4+ years
+29,North,4+ years
+30,North,4+ years
+31,South,Under 1 year
+32,South,Under 1 year
+33,South,1-3 years
+34,South,1-3 years
+35,South,1-3 years
+36,South,1-3 years
+37,South,4+ years
+38,South,4+ years
+39,South,4+ years
+40,South,4+ years

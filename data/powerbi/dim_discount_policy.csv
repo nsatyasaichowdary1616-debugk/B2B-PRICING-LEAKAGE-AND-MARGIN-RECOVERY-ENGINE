@@ -1,0 +1,13 @@
+policy_id,segment,category,discount_cap_rate,freight_free_min_usd
+1,Enterprise,Networking,0.18,3000
+2,Enterprise,Compute,0.15,4500
+3,Enterprise,Storage,0.17,3500
+4,Enterprise,Accessories,0.22,1200
+5,Mid-Market,Networking,0.14,2200
+6,Mid-Market,Compute,0.12,3500
+7,Mid-Market,Storage,0.13,2500
+8,Mid-Market,Accessories,0.18,900
+9,SMB,Networking,0.1,1500
+10,SMB,Compute,0.08,2500
+11,SMB,Storage,0.09,1800
+12,SMB,Accessories,0.14,600

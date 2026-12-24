@@ -1,0 +1,49 @@
+sku_id,category,sku_name,effective_start_date,effective_end_date,unit_list_price,unit_cogs
+1,Networking,Edge Router,2025-01-01,2025-06-30,420,277
+1,Networking,Edge Router,2025-07-01,2025-12-31,435,284
+2,Networking,Managed Switch,2025-01-01,2025-06-30,680,454
+2,Networking,Managed Switch,2025-07-01,2025-12-31,705,466
+3,Networking,WiFi Access Point,2025-01-01,2025-06-30,215,142
+3,Networking,WiFi Access Point,2025-07-01,2025-12-31,225,146
+4,Networking,Fiber Gateway,2025-01-01,2025-06-30,850,569
+4,Networking,Fiber Gateway,2025-07-01,2025-12-31,880,581
+5,Networking,VPN Appliance,2025-01-01,2025-06-30,1120,740
+5,Networking,VPN Appliance,2025-07-01,2025-12-31,1160,766
+6,Networking,PoE Injector,2025-01-01,2025-06-30,79,49
+6,Networking,PoE Injector,2025-07-01,2025-12-31,82,51
+7,Compute,Mini PC,2025-01-01,2025-06-30,575,394
+7,Compute,Mini PC,2025-07-01,2025-12-31,595,407
+8,Compute,Rack Server,2025-01-01,2025-06-30,2650,1810
+8,Compute,Rack Server,2025-07-01,2025-12-31,2740,1855
+9,Compute,Thin Client,2025-01-01,2025-06-30,335,219
+9,Compute,Thin Client,2025-07-01,2025-12-31,345,226
+10,Compute,Workstation,2025-01-01,2025-06-30,1620,1095
+10,Compute,Workstation,2025-07-01,2025-12-31,1680,1129
+11,Compute,Edge Server,2025-01-01,2025-06-30,1920,1290
+11,Compute,Edge Server,2025-07-01,2025-12-31,1995,1330
+12,Compute,GPU Module,2025-01-01,2025-06-30,980,670
+12,Compute,GPU Module,2025-07-01,2025-12-31,1010,685
+13,Storage,Backup Drive,2025-01-01,2025-06-30,145,94
+13,Storage,Backup Drive,2025-07-01,2025-12-31,149,97
+14,Storage,NAS Enclosure,2025-01-01,2025-06-30,760,504
+14,Storage,NAS Enclosure,2025-07-01,2025-12-31,785,520
+15,Storage,SSD Module,2025-01-01,2025-06-30,185,123
+15,Storage,SSD Module,2025-07-01,2025-12-31,192,126
+16,Storage,Disk Array,2025-01-01,2025-06-30,2430,1625
+16,Storage,Disk Array,2025-07-01,2025-12-31,2520,1670
+17,Storage,RAID Controller,2025-01-01,2025-06-30,480,315
+17,Storage,RAID Controller,2025-07-01,2025-12-31,498,321
+18,Storage,Tape Drive,2025-01-01,2025-06-30,1240,814
+18,Storage,Tape Drive,2025-07-01,2025-12-31,1280,834
+19,Accessories,USB Dock,2025-01-01,2025-06-30,155,93
+19,Accessories,USB Dock,2025-07-01,2025-12-31,160,96
+20,Accessories,Power Adapter,2025-01-01,2025-06-30,65,39
+20,Accessories,Power Adapter,2025-07-01,2025-12-31,68,40
+21,Accessories,Monitor Arm,2025-01-01,2025-06-30,110,68
+21,Accessories,Monitor Arm,2025-07-01,2025-12-31,115,70
+22,Accessories,KVM Switch,2025-01-01,2025-06-30,265,164
+22,Accessories,KVM Switch,2025-07-01,2025-12-31,275,169
+23,Accessories,Cable Kit,2025-01-01,2025-06-30,48,29
+23,Accessories,Cable Kit,2025-07-01,2025-12-31,50,30
+24,Accessories,Rack Shelf,2025-01-01,2025-06-30,95,59
+24,Accessories,Rack Shelf,2025-07-01,2025-12-31,99,61
