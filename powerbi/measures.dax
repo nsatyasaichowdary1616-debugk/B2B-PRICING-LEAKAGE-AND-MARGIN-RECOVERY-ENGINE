@@ -1,0 +1,68 @@
+// Waterfall
+Gross List Revenue = SUM(fact_order_lines[gross_list_revenue])
+
+Invoice Discount $ = SUM(fact_order_lines[invoice_discount_usd])
+
+Invoice Revenue = [Gross List Revenue] - [Invoice Discount $]
+
+Rebates $ = SUM(fact_order_lines[rebate_accrual_usd])
+
+Freight $ = SUM(fact_order_lines[freight_absorbed_usd])
+
+Payment Discounts $ = SUM(fact_order_lines[payment_discount_usd])
+
+Returns $ = SUM(fact_order_lines[returns_credit_usd])
+
+Pocket Revenue =
+    [Invoice Revenue] - [Rebates $] - [Freight $] - [Payment Discounts $] - [Returns $]
+
+COGS $ = SUM(fact_order_lines[cogs_usd])
+
+Service $ = SUM(fact_order_lines[cost_to_serve_usd])
+
+Invoice Margin $ = [Invoice Revenue] - [COGS $]
+
+Invoice Margin % = DIVIDE([Invoice Margin $], [Invoice Revenue])
+
+Pocket Margin $ = [Pocket Revenue] - [COGS $] - [Service $]
+
+Pocket Margin % = DIVIDE([Pocket Margin $], [Pocket Revenue])
+
+Total Waterfall Leakage $ = [Gross List Revenue] - [Pocket Revenue]
+
+Leakage % of List = DIVIDE([Total Waterfall Leakage $], [Gross List Revenue])
+
+// Diagnostics
+Unauthorized Override $ = SUM(fact_order_lines[override_usd])
+
+Freight Bleed $ = SUM(fact_order_lines[freight_bleed_usd])
+
+Unearned Early-Pay $ = SUM(fact_order_lines[unearned_usd])
+
+MoM Pocket Margin Delta % =
+    VAR PriorMargin = CALCULATE([Pocket Margin $], DATEADD(dim_date[order_date], -1, MONTH))
+    RETURN DIVIDE([Pocket Margin $] - PriorMargin, PriorMargin)
+
+Peer Price Index =
+    DIVIDE([Pocket Revenue], SUMX(fact_order_lines,
+        fact_order_lines[quantity] * fact_order_lines[median_price]))
+
+Margin Mirage = IF([Invoice Margin $] > 0 && [Pocket Margin $] < 0, 1, 0)
+
+// Recovery
+Recovered $ =
+    [Unauthorized Override $] * SELECTEDVALUE('Override Compliance %'[Override Compliance %], 0) / 100
+    + [Freight Bleed $] * SELECTEDVALUE('Freight Rule Enforcement %'[Freight Rule Enforcement %], 0) / 100
+    + [Unearned Early-Pay $] * SELECTEDVALUE('Unearned Discount Recovery %'[Unearned Discount Recovery %], 0) / 100
+
+Projected Pocket Margin $ = [Pocket Margin $] + [Recovered $]
+
+Projected Pocket Margin % =
+    DIVIDE([Projected Pocket Margin $], [Pocket Revenue] + [Recovered $])
+
+Residual Floor Lift $ = SUM(fact_order_lines[floor_usd])
+
+Full Recovery $ =
+    [Unauthorized Override $] + [Freight Bleed $] + [Unearned Early-Pay $] + [Residual Floor Lift $]
+
+Full Potential Margin $ = [Pocket Margin $] + [Full Recovery $]
