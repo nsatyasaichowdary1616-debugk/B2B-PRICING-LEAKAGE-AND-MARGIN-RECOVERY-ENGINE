@@ -1,0 +1,8 @@
+*.db
+data/raw/
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.mplconfig/
+*.py[cod]
