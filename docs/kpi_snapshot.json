@@ -1,0 +1,158 @@
+{
+  "raw_lines": 60000,
+  "clean_lines": 59700,
+  "quarantined": 300,
+  "raw_gross": 199711968.0,
+  "rejected_gross": 1054322.0,
+  "csv_bytes": 9216254,
+  "months": 12,
+  "skus": 24,
+  "customers": 500,
+  "waterfall": {
+    "period": "Overall",
+    "list_usd": 198657646,
+    "discount": 16448944.58,
+    "invoice": 182208701.42,
+    "rebates": 6226719.59,
+    "freight": 1238181.0,
+    "payment": 667676.62,
+    "credits": 3753698.36,
+    "pocket": 170322425.85,
+    "cogs": 132023169.0,
+    "service": 4260135.03,
+    "invoice_margin": 50185532.42,
+    "margin": 34039121.82,
+    "leakage": 28335220.15,
+    "discount_pct": 8.28,
+    "rebate_pct": 3.13,
+    "freight_pct": 0.62,
+    "payment_pct": 0.34,
+    "credit_pct": 1.89,
+    "cogs_pct": 66.46,
+    "service_pct": 2.14,
+    "leakage_pct": 14.26,
+    "margin_pct": 19.99,
+    "trailing_3m_margin": null,
+    "mom_margin_pct": null
+  },
+  "mirages": [
+    {
+      "customer_id": 3,
+      "invoice": 5652746.77,
+      "invoice_margin": 1150311.77,
+      "rebates": 706593.37,
+      "freight": 44893.5,
+      "payment": 18557.28,
+      "unearned": 2952.95,
+      "credits": 672322.81,
+      "service": 484557.84,
+      "pocket": 4210379.81,
+      "margin": -776613.03,
+      "invoice_pct": 20.35,
+      "pocket_pct": -18.45
+    },
+    {
+      "customer_id": 4,
+      "invoice": 6124125.96,
+      "invoice_margin": 1236649.96,
+      "rebates": 765515.6,
+      "freight": 46789.5,
+      "payment": 19120.06,
+      "unearned": 4313.21,
+      "credits": 576051.93,
+      "service": 524865.03,
+      "pocket": 4716648.87,
+      "margin": -695692.16,
+      "invoice_pct": 20.19,
+      "pocket_pct": -14.75
+    },
+    {
+      "customer_id": 2,
+      "invoice": 5796165.09,
+      "invoice_margin": 1182936.09,
+      "rebates": 724520.63,
+      "freight": 43625.0,
+      "payment": 21605.92,
+      "unearned": 3973.49,
+      "credits": 527398.9,
+      "service": 496730.4,
+      "pocket": 4479014.64,
+      "margin": -630944.76,
+      "invoice_pct": 20.41,
+      "pocket_pct": -14.09
+    },
+    {
+      "customer_id": 1,
+      "invoice": 5926003.75,
+      "invoice_margin": 1202968.75,
+      "rebates": 740750.5,
+      "freight": 46039.5,
+      "payment": 21711.65,
+      "unearned": 4452.56,
+      "credits": 413279.36,
+      "service": 507898.48,
+      "pocket": 4704222.74,
+      "margin": -526710.74,
+      "invoice_pct": 20.3,
+      "pocket_pct": -11.2
+    }
+  ],
+  "mirage_count": 4,
+  "mirage_loss": 2629960.69,
+  "top_reps": [
+    {
+      "region": "West",
+      "rep_id": 11,
+      "overrides": 243,
+      "excess": 27157.02,
+      "region_rank": 1,
+      "company_rank": 1
+    },
+    {
+      "region": "South",
+      "rep_id": 38,
+      "overrides": 124,
+      "excess": 25350.56,
+      "region_rank": 1,
+      "company_rank": 2
+    },
+    {
+      "region": "South",
+      "rep_id": 39,
+      "overrides": 126,
+      "excess": 24781.99,
+      "region_rank": 2,
+      "company_rank": 3
+    },
+    {
+      "region": "East",
+      "rep_id": 1,
+      "overrides": 245,
+      "excess": 24088.96,
+      "region_rank": 1,
+      "company_rank": 4
+    },
+    {
+      "region": "South",
+      "rep_id": 32,
+      "overrides": 126,
+      "excess": 23282.68,
+      "region_rank": 3,
+      "company_rank": 5
+    }
+  ],
+  "counts": {
+    "unauthorized_override": 4690,
+    "freight_bleed": 11334,
+    "unearned_discount": 2368,
+    "below_floor": 5925
+  },
+  "levers": {
+    "override_usd": 690271.72,
+    "freight_bleed_usd": 313521.0,
+    "unearned_usd": 145575.36,
+    "floor_usd": 2422294.59
+  },
+  "recovery": 3571662.67,
+  "projected_margin": 37610784.49
+}

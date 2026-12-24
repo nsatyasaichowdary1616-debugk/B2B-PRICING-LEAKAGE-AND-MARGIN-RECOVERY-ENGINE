@@ -1,0 +1,25 @@
+sku_id,category,sku_name
+1,Networking,Edge Router
+2,Networking,Managed Switch
+3,Networking,WiFi Access Point
+4,Networking,Fiber Gateway
+5,Networking,VPN Appliance
+6,Networking,PoE Injector
+7,Compute,Mini PC
+8,Compute,Rack Server
+9,Compute,Thin Client
+10,Compute,Workstation
+11,Compute,Edge Server
+12,Compute,GPU Module
+13,Storage,Backup Drive
+14,Storage,NAS Enclosure
+15,Storage,SSD Module
+16,Storage,Disk Array
+17,Storage,RAID Controller
+18,Storage,Tape Drive
+19,Accessories,USB Dock
+20,Accessories,Power Adapter
+21,Accessories,Monitor Arm
+22,Accessories,KVM Switch
+23,Accessories,Cable Kit
+24,Accessories,Rack Shelf
